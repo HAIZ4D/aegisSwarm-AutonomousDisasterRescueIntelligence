@@ -355,7 +355,11 @@ Then open `http://localhost:8501` in your browser.
 ## 👥 Team
 
 **Sigma Coders** — Universiti Putra Malaysia
-
+Team member: 
+1. Muhammad Haizad bin Murad (Leader)
+2. Hafiy Azfar bin Mohd Asri
+3. Muhammad Naim bin Mazni
+4. Hazriq Haykal Norrol Farhan
 > Building AI solutions for real-world impact in Southeast Asia.
 
 ---
